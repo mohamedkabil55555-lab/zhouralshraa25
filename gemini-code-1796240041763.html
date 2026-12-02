@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسة زهور الصحراء للمقاولات العامة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#1e3a8a',
+                            navy: '#0f172a',
+                            gold: '#d97706',
+                            goldhover: '#b45309',
+                            sky: '#0284c7',
+                            light: '#f8fafc'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Cairo', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- Top Bar -->
+    <div class="bg-brand-navy text-slate-300 py-2.5 text-xs border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-4">
+            <div class="flex items-center gap-6">
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-id-card text-brand-gold"></i>
+                    <span>الرقم الوطني الموحد: <strong class="text-white font-mono">7011882946</strong></span>
+                </span>
+                <span class="hidden md:flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-brand-gold"></i>
+                    <span>المملكة العربية السعودية</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:0553065573" class="hover:text-amber-400 transition-colors flex items-center gap-1.5" dir="ltr">
+                    <span>+966 55 306 5573</span>
+                    <i class="fa-solid fa-phone text-xs"></i>
+                </a>
+                <a href="mailto:zabda.1401@gmail.com" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>zabda.1401@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl bg-white border border-slate-200 p-1 shadow-sm flex items-center justify-center overflow-hidden shrink-0">
+                    <img src="images.jpg" alt="شعار مؤسسة زهور الصحراء للمقاولات العامة" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <h1 class="text-lg sm:text-xl font-black text-brand-navy leading-tight">مؤسسة زهور الصحراء</h1>
+                    <p class="text-xs text-brand-gold font-bold">للمقاولات العامة والتجهيزات الإنشائية</p>
+                </div>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-bold text-slate-700">
+                <a href="#about" class="hover:text-brand-blue transition-colors">عن المؤسسة</a>
+                <a href="#services" class="hover:text-brand-blue transition-colors">خدماتنا</a>
+                <a href="#projects" class="hover:text-brand-blue transition-colors">معرض الأعمال</a>
+                <a href="#credentials" class="hover:text-brand-blue transition-colors">بيانات اعتمادنا</a>
+                <a href="#contact" class="hover:text-brand-blue transition-colors">تواصل معنا</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/966553065573" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2 shadow-sm transition-all">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span class="hidden sm:inline">تواصل عبر الواتساب</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="about" class="relative bg-gradient-to-b from-brand-navy via-slate-900 to-brand-blue text-white py-20 lg:py-28 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center justify-between gap-12">
+            <div class="lg:w-1/2 space-y-6 text-center lg:text-right">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-bold">
+                    <i class="fa-solid fa-building-shield"></i> مقاولات معتمدة ومسجلة رسمياً
+                </div>
+                <h2 class="text-3xl sm:text-5xl font-black leading-tight">
+                    مؤسسة <span class="text-amber-400">زهور الصحراء</span> للمقاولات العامة
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                    نحن متخصصون في كافة أعمال التشييد والبناء، الصبات الخرسانية، تسليح الهياكل، والإنشاءات الهندسية الشاملة بأعلى معايير الجودة والسلامة داخل المملكة العربية السعودية.
+                </p>
+
+                <div class="grid grid-cols-2 gap-4 pt-2">
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-3.5 text-right">
+                        <span class="text-xs text-amber-400 font-bold block">الرقم الوطني الموحد</span>
+                        <span class="text-sm font-extrabold font-mono text-white">7011882946</span>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-3.5 text-right">
+                        <span class="text-xs text-amber-400 font-bold block">التنفيذ والتسليم</span>
+                        <span class="text-sm font-extrabold text-white">دقة وإتقان واحترافية</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-4 justify-center lg:justify-start pt-4">
+                    <a href="https://wa.me/966553065573" target="_blank" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition-all shadow-lg flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>طلب استشارة أو تسعير</span>
+                    </a>
+                    <a href="tel:0553065573" class="border border-slate-700 hover:border-slate-500 text-slate-200 font-bold px-6 py-3.5 rounded-xl transition-all bg-slate-800/50 flex items-center gap-2">
+                        <i class="fa-solid fa-phone"></i>
+                        <span dir="ltr">055 306 5573</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:w-1/2 w-full">
+                <div class="relative rounded-3xl overflow-hidden border-4 border-white/10 shadow-2xl">
+                    <img src="657d8db9bb9111702727097.webp" alt="مشاريع مؤسسة زهور الصحراء للمقاولات العامة" class="w-full h-80 sm:h-96 object-cover">
+                    <div class="absolute bottom-4 right-4 left-4 bg-slate-900/90 backdrop-blur-md p-4 rounded-xl border border-slate-700 text-xs flex items-center justify-between">
+                        <span class="text-slate-300 font-semibold"><i class="fa-solid fa-helmet-safety text-amber-400 ml-2"></i> تنفيذ المشاريع المعمارية والهيكلية</span>
+                        <span class="text-emerald-400 font-bold">جاهزية كاملة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Credentials -->
+    <section id="credentials" class="py-10 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-slate-900 to-brand-navy rounded-2xl p-6 sm:p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-md">
+                <div class="flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-2xl shrink-0 border border-amber-500/30">
+                        <i class="fa-solid fa-file-contract"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-black text-white">الاعتماد والتسجيل الرسمي</h4>
+                        <p class="text-slate-300 text-xs sm:text-sm">مؤسسة زهور الصحراء مسجلة في المركز السعودي للأعمال</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-4 border-t md:border-t-0 md:border-r border-slate-700 pt-4 md:pt-0 md:pr-6">
+                    <div>
+                        <span class="text-xs text-slate-400 block">الرقم الوطني الموحد للمنشأة</span>
+                        <span class="text-xl font-black font-mono text-amber-400 tracking-wider">7011882946</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <h3 class="text-brand-blue font-extrabold text-sm tracking-wider uppercase">خدماتنا المتخصصة</h3>
+                <h4 class="text-3xl font-black text-slate-900">حلول إنشائية ومقاولات متكاملة</h4>
+                <p class="text-slate-600 text-sm">نقدم مجموعة شاملة من خدمات التشييد والبناء تحت إشراف هندسي وتنفيذي دقيق.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-md transition-all group">
+                    <div class="h-48 bg-slate-800 relative overflow-hidden">
+                        <img src="images (6).jpg" alt="المقاولات العامة والبناء" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent"></div>
+                        <span class="absolute bottom-3 right-4 text-white font-bold text-lg">المقاولات العامة والبناء</span>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            تنفيذ كافة أعمال المباني السكنية والتجارية وفق المعايير والاشتراطات الفنية المعتمدة.
+                        </p>
+                        <ul class="text-xs text-slate-500 space-y-2 pt-2 border-t border-slate-100">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> إنشاء المباني والمنشآت</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> إشراف تنفيذي دقيق</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-md transition-all group">
+                    <div class="h-48 bg-slate-800 relative overflow-hidden">
+                        <img src="images (5).jpg" alt="أعمال التسليح والصبات" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent"></div>
+                        <span class="absolute bottom-3 right-4 text-white font-bold text-lg">أعمال التسليح والصبات</span>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            تجهيز شبكات حديد التسليح والأسقف الخرسانية وتمديدات المواسير والخدمات.
+                        </p>
+                        <ul class="text-xs text-slate-500 space-y-2 pt-2 border-t border-slate-100">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> تسليح الأسقف والهياكل</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> تجهيز شبكات التمديدات</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-md transition-all group">
+                    <div class="h-48 bg-slate-800 relative overflow-hidden">
+                        <img src="images (1).jpg" alt="الهياكل الخرسانية والعظم" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent"></div>
+                        <span class="absolute bottom-3 right-4 text-white font-bold text-lg">الهياكل الخرسانية والعظم</span>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            بناء الأعمدة والشدات الخشبية والهيكل الإنشائي للمباني بكفاءة عالية.
+                        </p>
+                        <ul class="text-xs text-slate-500 space-y-2 pt-2 border-t border-slate-100">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> شدات الأعمدة والنجارة</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> التزام بالجدول الزمني</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects / Image Gallery Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <h3 class="text-brand-blue font-extrabold text-sm tracking-wider uppercase">معرض أعمالنا</h3>
+                <h4 class="text-3xl font-black text-slate-900">صور ميدانية لمشروعاتنا الإنشاءية</h4>
+                <p class="text-slate-600 text-sm">نماذج من مواقع العمل والتسليح والصبات الخرسانية لمؤسسة زهور الصحراء</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group relative rounded-2xl overflow-hidden bg-slate-900 shadow-md hover:shadow-xl transition-all border border-slate-200">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="images (5).jpg" alt="تجهيز شبكات حديد التسليح" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                    </div>
+                    <div class="p-5 absolute bottom-0 right-0 left-0 text-white">
+                        <span class="bg-amber-500 text-slate-950 text-[10px] font-extrabold px-2.5 py-1 rounded-md mb-2 inline-block">موقع ميداني</span>
+                        <h5 class="font-bold text-lg leading-snug">تجهيز شبكات حديد التسليح</h5>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden bg-slate-900 shadow-md hover:shadow-xl transition-all border border-slate-200">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="images (2).jpg" alt="صب الخرسانات بالمضخات" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                    </div>
+                    <div class="p-5 absolute bottom-0 right-0 left-0 text-white">
+                        <span class="bg-amber-500 text-slate-950 text-[10px] font-extrabold px-2.5 py-1 rounded-md mb-2 inline-block">صب خرساني</span>
+                        <h5 class="font-bold text-lg leading-snug">صب الخرسانات والأساسات</h5>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden bg-slate-900 shadow-md hover:shadow-xl transition-all border border-slate-200">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="images (1).jpg" alt="شدات الأعمدة والنجارة المسلحة" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                    </div>
+                    <div class="p-5 absolute bottom-0 right-0 left-0 text-white">
+                        <span class="bg-amber-500 text-slate-950 text-[10px] font-extrabold px-2.5 py-1 rounded-md mb-2 inline-block">شدات ونجارة</span>
+                        <h5 class="font-bold text-lg leading-snug">شدات الأعمدة والهيكل الإنشائي</h5>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden bg-slate-900 shadow-md hover:shadow-xl transition-all border border-slate-200">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="images (4).jpg" alt="أعمال الحفر والتسليح" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                    </div>
+                    <div class="p-5 absolute bottom-0 right-0 left-0 text-white">
+                        <span class="bg-amber-500 text-slate-950 text-[10px] font-extrabold px-2.5 py-1 rounded-md mb-2 inline-block">أساسات</span>
+                        <h5 class="font-bold text-lg leading-snug">تجهيز وتسليح الأساسات</h5>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden bg-slate-900 shadow-md hover:shadow-xl transition-all border border-slate-200">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="images (3).jpg" alt="إشراف ومساحة المواقع" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                    </div>
+                    <div class="p-5 absolute bottom-0 right-0 left-0 text-white">
+                        <span class="bg-amber-500 text-slate-950 text-[10px] font-extrabold px-2.5 py-1 rounded-md mb-2 inline-block">إشراف هندسي</span>
+                        <h5 class="font-bold text-lg leading-snug">متابعة وإشراف مواقع الإنشاء</h5>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden bg-slate-900 shadow-md hover:shadow-xl transition-all border border-slate-200">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="images (6).jpg" alt="مشروعات البناء والتشييد" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                    </div>
+                    <div class="p-5 absolute bottom-0 right-0 left-0 text-white">
+                        <span class="bg-amber-500 text-slate-950 text-[10px] font-extrabold px-2.5 py-1 rounded-md mb-2 inline-block">تشييد وبناء</span>
+                        <h5 class="font-bold text-lg leading-snug">أعمال التشييد والمقاولات العامة</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Direct Call Section -->
+    <section id="contact" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+                <h3 class="text-brand-blue font-extrabold text-sm uppercase">تواصل معنا</h3>
+                <h4 class="text-3xl font-black text-slate-900">قنوات التواصل المباشرة</h4>
+                <p class="text-slate-600 text-sm">يسعدنا استقبال استفساراتكم وطلبات التسعير والمقاولات</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <a href="tel:0553065573" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-blue transition-all flex items-center gap-4 shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs text-slate-500 font-bold block">رقم الجوال</span>
+                        <span class="text-base font-black text-slate-900" dir="ltr">055 306 5573</span>
+                    </div>
+                </a>
+
+                <a href="https://wa.me/966553065573" target="_blank" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-emerald-600 transition-all flex items-center gap-4 shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs text-slate-500 font-bold block">واتساب مباشر</span>
+                        <span class="text-base font-black text-slate-900">مراسلة فورية</span>
+                    </div>
+                </a>
+
+                <a href="mailto:zabda.1401@gmail.com" class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-gold transition-all flex items-center gap-4 shadow-sm">
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-brand-gold flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs text-slate-500 font-bold block">البريد الإلكتروني</span>
+                        <span class="text-sm font-black text-slate-900 break-all">zabda.1401@gmail.com</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-slate-300 py-8 mt-auto border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div>
+                <strong class="text-white">مؤسسة زهور الصحراء للمقاولات العامة</strong> — الرقم الوطني الموحد: <span class="font-mono text-amber-400">7011882946</span>
+            </div>
+            <div class="text-slate-400">
+                المملكة العربية السعودية
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
